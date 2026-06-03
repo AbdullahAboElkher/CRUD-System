@@ -1,0 +1,69 @@
+<html>
+
+<head>
+
+  <link rel="stylesheet" href="./css/index_style.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+</head>
+
+<body>
+
+  <!-- inputs to take data -->
+  <div class="container py-4 border border-1 border-info mt-5 shadow">
+
+    <div class="mb-3">
+      <label class="form-label text-secondary" for="productNameInput">Product Name</label>
+      <input class="form-control" type="text" id="productNameInput">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label text-secondary " for="productPriceInput">Product Price</label>
+      <input class="form-control" type="number" id="productPriceInput">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label text-secondary" for="productCategoryInput">Product Category</label>
+      <input class="form-control" type="text" id="productCategoryInput">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label text-secondary " for="productDescriptionInput">Product Description</label>
+      <textarea class="form-control" type="text" id="productDescriptionInput"></textarea>
+    </div>
+
+
+    <div class="mb-3">
+      <label class="form-label text-secondary " for="productImgeInput">Product Imge</label>
+      <input class="form-control" accept="imge/*" type="file" id="productImgeInput"></input>
+    </div>
+
+    <button id="addBtn" onclick="addProduct()" class="btn btn-outline-primary">Add Product</button>
+
+    <button id="updateBtn" onclick="updateProduct()" class="btn btn-outline-warning d-none">Update Product</button>
+
+
+
+  </div>
+
+
+  <input id="serchInput" oninput="searchProduct()" class="form-control w-75 my-5 m-auto" placeholder="search product"
+    type="text">
+
+
+  <!-- display product-->
+
+  <div class="container">
+    <div id="cardDesign" class="row">
+
+
+
+
+    </div>
+  </div>
+
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+
+</html>
